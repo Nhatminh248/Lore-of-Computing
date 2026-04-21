@@ -1,0 +1,52 @@
+# --- OS generated files ---
+.DS_Store
+.DS_Store?
+ehthumbs.db
+Thumbs.db
+
+# --- Editor / IDE files ---
+# Loại bỏ các tệp tạm của Neovim/Vim và các swap files
+*.swp
+*.swo
+*.swn
+.netrwhist
+undo/
+# Loại bỏ tệp cấu hình của VS Code nếu bạn có dùng
+.vscode/
+
+# --- Python ---
+# Loại bỏ các thư mục bytecode và môi trường ảo
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+
+# --- C / C++ ---
+# Loại bỏ các tệp thực thi và tệp đối tượng sau khi compile
+*.o
+*.obj
+*.exe
+*.out
+# Loại bỏ thư mục debug/build nếu có
+build/
+bin/
+
+# --- Markdown / Documentation ---
+# Nếu bạn dùng các công cụ convert như Pandoc để tạo PDF từ MD
+*.pdf
+*.docx
+*.html
+# Ngoại trừ các tệp đồ họa cần thiết cho bài viết
+!*.png
+!*.jpg
+!*.jpeg
+!*.gif
+!*.svg
+
+# --- Archiving ---
+*.zip
+*.tar.gz
+*.rar
